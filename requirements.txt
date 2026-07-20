@@ -1,0 +1,6 @@
+fastapi>=0.100
+uvicorn
+python-dotenv
+requests
+PyJWT>=2.0
+passlib[bcrypt]>=1.7
